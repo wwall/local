@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<AccumulationRegister uuid="6431e069-c142-4181-b1ea-cf4e1d861c4c">
+		<InternalInfo>
+			<xr:GeneratedType name="AccumulationRegisterRecord.ТолькоВКонфигурации_171" category="Record">
+				<xr:TypeId>19d59502-048b-4ce9-9254-5bbc87a8294e</xr:TypeId>
+				<xr:ValueId>5e19edb9-7771-4690-9374-ea28645d846d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterManager.ТолькоВКонфигурации_171" category="Manager">
+				<xr:TypeId>d3c14bef-0c74-441d-b789-6c4d2d2794e7</xr:TypeId>
+				<xr:ValueId>bacf33e7-9cb5-478d-9992-1b089147368e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterSelection.ТолькоВКонфигурации_171" category="Selection">
+				<xr:TypeId>b7f15fa6-171c-400e-9889-e8a6ae103a18</xr:TypeId>
+				<xr:ValueId>7b5a14ab-5adf-4b82-b1dd-a2de95a56c8c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterList.ТолькоВКонфигурации_171" category="List">
+				<xr:TypeId>15de483c-0d82-4649-9b7b-4111e36bea0c</xr:TypeId>
+				<xr:ValueId>dcb4205f-97c2-40a2-8046-b806affe15ae</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordSet.ТолькоВКонфигурации_171" category="RecordSet">
+				<xr:TypeId>f80319b6-d945-4c1e-b140-5961ef436513</xr:TypeId>
+				<xr:ValueId>2d20ddee-13b2-41cf-8c60-ab8204dca633</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordKey.ТолькоВКонфигурации_171" category="RecordKey">
+				<xr:TypeId>6fef7fe1-657b-420a-a54b-560382d527d6</xr:TypeId>
+				<xr:ValueId>83332c21-8138-4fff-a657-0508a01fea96</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ТолькоВКонфигурации_171</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>dfb3f7c3-ee2a-4c69-af88-8d37565451f8</ExtendedConfigurationObject>
+			<RegisterType>Balance</RegisterType>
+		</Properties>
+		<ChildObjects/>
+	</AccumulationRegister>
+</MetaDataObject>

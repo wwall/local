@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.21">
+	<ConfigVersions>
+		<Metadata name="AccumulationRegister.ПрефиксРасширения1_РегистрНакопления1" id="624e9987-e622-4569-bc7e-33d977b896ea" configVersion="9692f30050777a785b459cb34bef153e4043a4f3">
+			<Metadata name="AccumulationRegister.ПрефиксРасширения1_РегистрНакопления1.Attribute.Реквизит1" id="1d622b6f-c939-47c2-b406-53137938f5ef"/>
+			<Metadata name="AccumulationRegister.ПрефиксРасширения1_РегистрНакопления1.Resource.Ресурс1" id="31cfbf26-0986-4d93-a499-700f51772e47"/>
+			<Metadata name="AccumulationRegister.ПрефиксРасширения1_РегистрНакопления1.Dimension.Измерение1" id="c249fb0e-9b45-47b2-9fce-71bab85f0e5a"/>
+		</Metadata>
+		<Metadata name="AccumulationRegister.ПрефиксРасширения1_РегистрНакопления2" id="94dd591b-8bab-4edd-8b2d-ae23936ff94e" configVersion="caeaa6d17591582cf697097f3f181d131da2bac1">
+			<Metadata name="AccumulationRegister.ПрефиксРасширения1_РегистрНакопления2.Resource.Ресурс1" id="65003709-6e3b-478f-9c77-8d52a19e3d48"/>
+			<Metadata name="AccumulationRegister.ПрефиксРасширения1_РегистрНакопления2.Attribute.Реквизит1" id="ba2201cc-1ae5-49f8-a637-b77f96dbaf68"/>
+			<Metadata name="AccumulationRegister.ПрефиксРасширения1_РегистрНакопления2.Dimension.Измерение1" id="ffc93e72-4b11-4748-983a-d5fb1fb8f7ec"/>
+		</Metadata>
+		<Metadata name="AccumulationRegister.ТолькоВКонфигурации_171" id="6431e069-c142-4181-b1ea-cf4e1d861c4c" configVersion="644062eacb3688ecddca0d70e6aa46cd8fed1062"/>
+		<Metadata name="Catalog.ВКонфигурацииИРасширении" id="7ac2955d-34c4-4d6c-a8b8-c33632b9a911" configVersion="e15411cfb417e2e504d9ba58aa5f32e4c6a80c86">
+			<Metadata name="Catalog.ВКонфигурацииИРасширении.TabularSection.ТабличнаяЧасть1.Attribute.Реквизит1" id="010fdc10-0b6c-453b-a59e-9635d51cf9cf"/>
+			<Metadata name="Catalog.ВКонфигурацииИРасширении.Attribute.ПрефиксРасширения1_Реквизит2" id="5badfbe5-aef7-47e1-8ab7-dd69c32f1170"/>
+			<Metadata name="Catalog.ВКонфигурацииИРасширении.TabularSection.ТабличнаяЧасть1.Attribute.ПрефиксРасширения1_Реквизит2" id="64ce2516-8409-4a63-a3d7-f9e123b1cab7"/>
+			<Metadata name="Catalog.ВКонфигурацииИРасширении.TabularSection.ТабличнаяЧасть1" id="af5f0000-3dc8-4581-8073-5af02d2456a9"/>
+			<Metadata name="Catalog.ВКонфигурацииИРасширении.Attribute.Реквизит1" id="fe1cc5f5-783a-418c-bba2-feec45673dba"/>
+		</Metadata>
+		<Metadata name="CommonModule.ОбщийМодульНаСервереБудутЗаимвствования" id="18509098-be7f-492b-8e1e-76cad669712e" configVersion="d649532bc09c20ec0f1e358ae284c8785459bd72"/>
+		<Metadata name="CommonModule.ОбщийМодульНаСервереБудутЗаимвствования.Module" id="18509098-be7f-492b-8e1e-76cad669712e.0" configVersion="c813d62b2036ed6675471c0ac5913787f3a56381"/>
+		<Metadata name="CommonModule.ПрефиксРасширения1_ОбщийМодуль1" id="1cb72218-ea7f-46f3-9020-1da7ef690928" configVersion="09e2beff4faca23aeb65779d134687d9d66a1d7c"/>
+		<Metadata name="Configuration.ИмяРасширения" id="db018c50-7400-4775-a75e-dde0dab20958" configVersion="859a88ceb7fabcf42a65ec60a5e871e56e0b1587"/>
+		<Metadata name="Document.ВКонфигурацииИРасширении" id="89fc7972-ee29-49cc-a191-e658f083c00d" configVersion="856c672650fea1a402c899b978689990fd79187b">
+			<Metadata name="Document.ВКонфигурацииИРасширении.TabularSection.ВКонфигурацииИРасширении_64" id="163c4f5e-f2d9-4a6d-9b58-6473ff209655"/>
+			<Metadata name="Document.ВКонфигурацииИРасширении.TabularSection.ВКонфигурацииИРасширении_64.Attribute.ВКонфигурацииИРасширении_67" id="b331c59f-d5d0-4f40-8a54-94b99dd88d73"/>
+			<Metadata name="Document.ВКонфигурацииИРасширении.TabularSection.ВКонфигурацииИРасширении_64.Attribute.ПрефиксРасширения1_Реквизит1" id="f708c07f-665c-4e82-a643-4a4edcb26a01"/>
+		</Metadata>
+		<Metadata name="Document.ВКонфигурацииИРасширении.Form.ФормаДокумента" id="8b172843-227b-4bf1-8e22-7b8bcd9c0c6d" configVersion="b2e26ca00307d5075e9baef9137c7334144bc54f"/>
+		<Metadata name="Document.ВКонфигурацииИРасширении.Form.ФормаДокумента.Form" id="8b172843-227b-4bf1-8e22-7b8bcd9c0c6d.0" configVersion="e05ff7c1f69e63d0323a876a184460f7bc12ef7f"/>
+		<Metadata name="Document.ПрефиксРасширения1_Документ1" id="1bbdf596-eb77-4e7b-b0ea-f3624068013e" configVersion="8b6132f810ee3876f6ad7e82c2cacdafcf633535">
+			<Metadata name="Document.ПрефиксРасширения1_Документ1.Attribute.Реквизит1" id="40db0ab9-fc05-4520-b7ec-11a45f6aa311"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_17" id="c31900bd-64c3-4900-bc0b-67ba39607476" configVersion="e05a0bf6b8134bed1e1b69fa862a56ecea6d4a11">
+			<Metadata name="InformationRegister.ТолькоВКонфигурации_17.Dimension.Измерение1" id="ca00aa83-3509-4ff1-be47-425bdbe2e9d4"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_17.Form.ПрефиксРасширения1_ФормаЗаписи" id="f90935b2-caa0-4752-8f20-333afee5196a" configVersion="c7cddd6c4057908b0d709fff850255d40b1b09a7"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_17.Form.ПрефиксРасширения1_ФормаЗаписи.Form" id="f90935b2-caa0-4752-8f20-333afee5196a.0" configVersion="ced0f70dc0bd2f63af21de96eb11f950f0c037ef"/>
+		<Metadata name="Language.Русский" id="5b6e14d2-ef31-431a-b10a-e8e9b81915cc" configVersion="174bc62ceae92fbd7fe5b656676a83ecb23c6326"/>
+		<Metadata name="Role.ПрефиксРасширения1_ОсновнаяРоль" id="f8d02bd4-bccb-46bb-96d1-b1fb60fb54c4" configVersion="a6a4f29e1eada9eff91eb074e5b24c696add7f74"/>
+		<Metadata name="Role.ПрефиксРасширения1_ОсновнаяРоль.Rights" id="f8d02bd4-bccb-46bb-96d1-b1fb60fb54c4.0" configVersion="76dda3aa3dfe55152257c485d5f803c892da697c"/>
+	</ConfigVersions>
+</ConfigDumpInfo>

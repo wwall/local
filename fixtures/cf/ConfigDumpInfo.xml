@@ -1,0 +1,257 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.21">
+	<ConfigVersions>
+		<Metadata name="AccumulationRegister.ВКонфигурацииИРасширении_181" id="f4d78957-4e30-4106-adf9-69a60ba8bb14" configVersion="aedf567f1eab18448fcfbf31496da15700000000">
+			<Metadata name="AccumulationRegister.ВКонфигурацииИРасширении_181.Attribute.Реквизит1" id="2d967e28-e854-432a-be3d-9a48d21f46aa"/>
+			<Metadata name="AccumulationRegister.ВКонфигурацииИРасширении_181.Resource.Ресурс1" id="3278295e-f36b-4631-88a0-be86d598295f"/>
+			<Metadata name="AccumulationRegister.ВКонфигурацииИРасширении_181.Dimension.Измерение1" id="5d27e1f1-e061-4324-ad5f-e3d467c8ad26"/>
+		</Metadata>
+		<Metadata name="AccumulationRegister.ВКонфигурацииИРасширении_181.AdditionalIndexes" id="f4d78957-4e30-4106-adf9-69a60ba8bb14.4" configVersion="0ecbf9efe282a248bc53b8212fad46b400000000"/>
+		<Metadata name="AccumulationRegister.ВКонфигурацииИРасширении_181.Form.ВКонфигурацииИРасширении_2_67" id="13cd6c92-340d-4db0-af58-0d80a2bb0005" configVersion="13a46ad2237d254d82f44b8d43e3bcdd00000000"/>
+		<Metadata name="AccumulationRegister.ВКонфигурацииИРасширении_181.Form.ВКонфигурацииИРасширении_2_67.Form" id="13cd6c92-340d-4db0-af58-0d80a2bb0005.0" configVersion="a7dd7b1a088db94bb1345cc6c8b3900700000000"/>
+		<Metadata name="AccumulationRegister.ВКонфигурацииИРасширении_181.Form.ВКонфигурацииИРасширении_2_67.Help" id="13cd6c92-340d-4db0-af58-0d80a2bb0005.1" configVersion="770d819560d3da4687076a69c396867300000000"/>
+		<Metadata name="AccumulationRegister.ВКонфигурацииИРасширении_181.Form.ДляПроверкиУдаления_2_67" id="354796b3-4027-4ef7-960d-ab2b4c26f9bb" configVersion="5e76cfafa59227429551f09d12c19b7f00000000"/>
+		<Metadata name="AccumulationRegister.ВКонфигурацииИРасширении_181.Form.ДляПроверкиУдаления_2_67.Form" id="354796b3-4027-4ef7-960d-ab2b4c26f9bb.0" configVersion="2104796779681941baae140af9e2c24700000000"/>
+		<Metadata name="AccumulationRegister.ВКонфигурацииИРасширении_181.Form.ДляПроверкиУдаления_2_67.Help" id="354796b3-4027-4ef7-960d-ab2b4c26f9bb.1" configVersion="a909fa3d9cc5064da4c4635af6ed8b9900000000"/>
+		<Metadata name="AccumulationRegister.ВКонфигурацииИРасширении_181.Form.ТолькоВКонфигурации_2_67" id="2375c7b7-e358-4cf2-b461-34b8f06a24ac" configVersion="2c16f419f0504c43a9fb7e76e69f2a7400000000"/>
+		<Metadata name="AccumulationRegister.ВКонфигурацииИРасширении_181.Form.ТолькоВКонфигурации_2_67.Form" id="2375c7b7-e358-4cf2-b461-34b8f06a24ac.0" configVersion="9b13f219bbc16d46bc5ab866861b2fd900000000"/>
+		<Metadata name="AccumulationRegister.ВКонфигурацииИРасширении_181.Form.ТолькоВКонфигурации_2_67.Help" id="2375c7b7-e358-4cf2-b461-34b8f06a24ac.1" configVersion="d462e29830296a41a4c5d1360258a30e00000000"/>
+		<Metadata name="AccumulationRegister.ВКонфигурацииИРасширении_181.Form.ФормаСписка_2_67" id="9fd822b8-7cf9-4881-9b03-de9347610d3c" configVersion="5d02a6182b2aed49844990a4e84976fd00000000"/>
+		<Metadata name="AccumulationRegister.ВКонфигурацииИРасширении_181.Form.ФормаСписка_2_67.Form" id="9fd822b8-7cf9-4881-9b03-de9347610d3c.0" configVersion="4fede21555b6d64cb4c6f9d079dbd16400000000"/>
+		<Metadata name="AccumulationRegister.ВКонфигурацииИРасширении_181.Form.ФормаСписка_2_67.Help" id="9fd822b8-7cf9-4881-9b03-de9347610d3c.1" configVersion="3a27223ce7f7884da917dd55da62376b00000000"/>
+		<Metadata name="AccumulationRegister.ВКонфигурацииИРасширении_181.Help" id="f4d78957-4e30-4106-adf9-69a60ba8bb14.0" configVersion="e72ba02bb829614a981606847ffe49fd00000000"/>
+		<Metadata name="AccumulationRegister.ВКонфигурацииИРасширении_181.ManagerModule" id="f4d78957-4e30-4106-adf9-69a60ba8bb14.2" configVersion="0da0fe36fc319c4d99561e0be97a49b300000000"/>
+		<Metadata name="AccumulationRegister.ВКонфигурацииИРасширении_181.RecordSetModule" id="f4d78957-4e30-4106-adf9-69a60ba8bb14.1" configVersion="aeaa05e4f9fbb041beabc16a1f894fd500000000"/>
+		<Metadata name="AccumulationRegister.ДляПроверкиУдаления_1234" id="404eb324-7371-4965-accb-73c8561cd777" configVersion="f3f39aecdfd6644db2546b4eef0712b300000000">
+			<Metadata name="AccumulationRegister.ДляПроверкиУдаления_1234.Resource.Ресурс1" id="02949b0b-c60c-4762-afdf-fe078c61d2eb"/>
+			<Metadata name="AccumulationRegister.ДляПроверкиУдаления_1234.Dimension.Измерение1" id="073b26db-e48c-4d12-ae8b-cbf46e430a0d"/>
+			<Metadata name="AccumulationRegister.ДляПроверкиУдаления_1234.Attribute.Реквизит1" id="106e59de-93d5-4ad2-8c59-5ffe4dd9ed5a"/>
+		</Metadata>
+		<Metadata name="AccumulationRegister.ДляПроверкиУдаления_1234.AdditionalIndexes" id="404eb324-7371-4965-accb-73c8561cd777.4" configVersion="4ec02c2417cba44c9054fc7d77f9bc0c00000000"/>
+		<Metadata name="AccumulationRegister.ДляПроверкиУдаления_1234.Form.ФормаСписка_6" id="bae2378b-d995-459e-a2a0-9a93b6d42586" configVersion="7f4b3948d8269546be189cc6981df78e00000000"/>
+		<Metadata name="AccumulationRegister.ДляПроверкиУдаления_1234.Form.ФормаСписка_6.Form" id="bae2378b-d995-459e-a2a0-9a93b6d42586.0" configVersion="de61a1431fb6c644ba6763222c4982c600000000"/>
+		<Metadata name="AccumulationRegister.ДляПроверкиУдаления_1234.Form.ФормаСписка_6.Help" id="bae2378b-d995-459e-a2a0-9a93b6d42586.1" configVersion="b17637404a3437408a36d1f31dff1bfb00000000"/>
+		<Metadata name="AccumulationRegister.ДляПроверкиУдаления_1234.Help" id="404eb324-7371-4965-accb-73c8561cd777.0" configVersion="9cf8308a8a40314aa9c541feb7dbe88900000000"/>
+		<Metadata name="AccumulationRegister.ДляПроверкиУдаления_1234.ManagerModule" id="404eb324-7371-4965-accb-73c8561cd777.2" configVersion="def09d9ea5974b4ead3de5bc9f0e9cdc00000000"/>
+		<Metadata name="AccumulationRegister.ДляПроверкиУдаления_1234.RecordSetModule" id="404eb324-7371-4965-accb-73c8561cd777.1" configVersion="d61a52d08cc22a4982c96c48403c6adb00000000"/>
+		<Metadata name="AccumulationRegister.ТолькоВКонфигурации_171" id="dfb3f7c3-ee2a-4c69-af88-8d37565451f8" configVersion="1532b638045445429143c02577c04c3a00000000">
+			<Metadata name="AccumulationRegister.ТолькоВКонфигурации_171.Dimension.ДляПроверкиУдаления_111" id="ccea3dd7-d4d6-4360-a006-d4b2d2eb5b95"/>
+			<Metadata name="AccumulationRegister.ТолькоВКонфигурации_171.Attribute.ВКонфигурацииИРасширении_11" id="efbebc2e-e366-4b89-b4b5-e5d6b56286d3"/>
+			<Metadata name="AccumulationRegister.ТолькоВКонфигурации_171.Resource.ТолькоВКонфигурации_11" id="feda03cf-b8f3-47bb-ba4f-5bb3a0c44753"/>
+		</Metadata>
+		<Metadata name="AccumulationRegister.ТолькоВКонфигурации_171.AdditionalIndexes" id="dfb3f7c3-ee2a-4c69-af88-8d37565451f8.4" configVersion="7967f9706a368b4bb60647c42fa0c2b200000000"/>
+		<Metadata name="AccumulationRegister.ТолькоВКонфигурации_171.Form.ВКонфигурацииИРасширении_43" id="e4edf168-e68f-4cd7-93fe-56b845b53571" configVersion="d06fc7167ab71144930b60f41284f9d000000000"/>
+		<Metadata name="AccumulationRegister.ТолькоВКонфигурации_171.Form.ВКонфигурацииИРасширении_43.Form" id="e4edf168-e68f-4cd7-93fe-56b845b53571.0" configVersion="4677fb0047fc954ba8a21dee971e13b400000000"/>
+		<Metadata name="AccumulationRegister.ТолькоВКонфигурации_171.Form.ВКонфигурацииИРасширении_43.Help" id="e4edf168-e68f-4cd7-93fe-56b845b53571.1" configVersion="9ed591a4606b7341849540cf4fba1b3a00000000"/>
+		<Metadata name="AccumulationRegister.ТолькоВКонфигурации_171.Form.ДляПроверкиУдаления_41" id="8b421e7d-0319-4894-ad33-05d686fae7ec" configVersion="769a07150890f64189763325c595894200000000"/>
+		<Metadata name="AccumulationRegister.ТолькоВКонфигурации_171.Form.ДляПроверкиУдаления_41.Form" id="8b421e7d-0319-4894-ad33-05d686fae7ec.0" configVersion="465e8032005add4694e784f75e41200500000000"/>
+		<Metadata name="AccumulationRegister.ТолькоВКонфигурации_171.Form.ДляПроверкиУдаления_41.Help" id="8b421e7d-0319-4894-ad33-05d686fae7ec.1" configVersion="4f9bf9148e4c004da34502ab1faf282500000000"/>
+		<Metadata name="AccumulationRegister.ТолькоВКонфигурации_171.Form.ТолькоВКонфигурации_42" id="5d5c7b92-627b-4b20-ad28-6ceb829095c1" configVersion="6fe124946ba3854190880f935c86d80400000000"/>
+		<Metadata name="AccumulationRegister.ТолькоВКонфигурации_171.Form.ТолькоВКонфигурации_42.Form" id="5d5c7b92-627b-4b20-ad28-6ceb829095c1.0" configVersion="f1ce81190c2fec41822471fb8546d5f800000000"/>
+		<Metadata name="AccumulationRegister.ТолькоВКонфигурации_171.Form.ТолькоВКонфигурации_42.Help" id="5d5c7b92-627b-4b20-ad28-6ceb829095c1.1" configVersion="de6bb80099a0a944b451de119b607f9400000000"/>
+		<Metadata name="AccumulationRegister.ТолькоВКонфигурации_171.Form.ФормаСписка_44" id="ec480589-1990-410a-8fe1-50f597dc3063" configVersion="53025b4ef8c62b408027f1303ece791000000000"/>
+		<Metadata name="AccumulationRegister.ТолькоВКонфигурации_171.Form.ФормаСписка_44.Form" id="ec480589-1990-410a-8fe1-50f597dc3063.0" configVersion="e4f51b50905b6f468075745b3c6a02cd00000000"/>
+		<Metadata name="AccumulationRegister.ТолькоВКонфигурации_171.Form.ФормаСписка_44.Help" id="ec480589-1990-410a-8fe1-50f597dc3063.1" configVersion="a0cf8b64242a0a4090979a25b2f45fe600000000"/>
+		<Metadata name="AccumulationRegister.ТолькоВКонфигурации_171.Help" id="dfb3f7c3-ee2a-4c69-af88-8d37565451f8.0" configVersion="0505e6ae5e5ac44fa7bf89b1727078ec00000000"/>
+		<Metadata name="AccumulationRegister.ТолькоВКонфигурации_171.ManagerModule" id="dfb3f7c3-ee2a-4c69-af88-8d37565451f8.2" configVersion="2d21898b3bbc6b4ea2e45c8e8385e23800000000"/>
+		<Metadata name="AccumulationRegister.ТолькоВКонфигурации_171.RecordSetModule" id="dfb3f7c3-ee2a-4c69-af88-8d37565451f8.1" configVersion="a20c2fdb6d4c464ba2227a139888a04e00000000"/>
+		<Metadata name="Catalog.ВКонфигурацииИРасширении" id="73109c36-787b-4c75-ac12-b6a402ce28b2" configVersion="4fcda09c73d5604a8af5161ea29e7ad000000000">
+			<Metadata name="Catalog.ВКонфигурацииИРасширении.TabularSection.ТабличнаяЧасть1.Attribute.Реквизит1" id="27a00744-de82-42ea-8f6b-6e80dfb636a5"/>
+			<Metadata name="Catalog.ВКонфигурацииИРасширении.TabularSection.ТабличнаяЧасть1" id="41a341b0-8adf-4185-a397-158f26dcb6d9"/>
+			<Metadata name="Catalog.ВКонфигурацииИРасширении.Attribute.Реквизит1" id="b6f40358-898c-4e41-9b9e-a0568b5d27f3"/>
+		</Metadata>
+		<Metadata name="Catalog.ВКонфигурацииИРасширении.AdditionalIndexes" id="73109c36-787b-4c75-ac12-b6a402ce28b2.1d" configVersion="4d67d31bcaa06040b344d0c4c8ed86d800000000"/>
+		<Metadata name="Catalog.ВКонфигурацииИРасширении.Form.ФормаВыбора" id="59304092-e40b-45a2-8e5e-391a25031650" configVersion="dbd684e3ee95ef4f8cd2b752cde5b27600000000"/>
+		<Metadata name="Catalog.ВКонфигурацииИРасширении.Form.ФормаВыбора.Form" id="59304092-e40b-45a2-8e5e-391a25031650.0" configVersion="3435abc3258a3f47b35f8c3a826b181400000000"/>
+		<Metadata name="Catalog.ВКонфигурацииИРасширении.Form.ФормаСписка" id="0bb00e17-2d5b-4e95-8c4a-468e414bc850" configVersion="8f0908913019124b8d8cec56512300f300000000"/>
+		<Metadata name="Catalog.ВКонфигурацииИРасширении.Form.ФормаСписка.Form" id="0bb00e17-2d5b-4e95-8c4a-468e414bc850.0" configVersion="a3c39274358d1d42807d0d27a70a9ba500000000"/>
+		<Metadata name="Catalog.ВКонфигурацииИРасширении.Form.ФормаЭлемента" id="491eec01-c4d1-402e-928c-c4c8ff07fdee" configVersion="51bad2d1ad85e14ba523ba2f3d5753a400000000"/>
+		<Metadata name="Catalog.ВКонфигурацииИРасширении.Form.ФормаЭлемента.Form" id="491eec01-c4d1-402e-928c-c4c8ff07fdee.0" configVersion="c5ed0e51d04be0499c8b5e8705b0575000000000"/>
+		<Metadata name="Catalog.ВКонфигурацииИРасширении.Help" id="73109c36-787b-4c75-ac12-b6a402ce28b2.1" configVersion="3b6edf75b9713b44a3d53a8ad8306fd000000000"/>
+		<Metadata name="Catalog.ВКонфигурацииИРасширении.ManagerModule" id="73109c36-787b-4c75-ac12-b6a402ce28b2.3" configVersion="6ca1cc19fbd5d74f9c764f781c4cbc1300000000"/>
+		<Metadata name="Catalog.ВКонфигурацииИРасширении.ObjectModule" id="73109c36-787b-4c75-ac12-b6a402ce28b2.0" configVersion="880a89d9f4412347b92fbdd2583963ea00000000"/>
+		<Metadata name="Catalog.ВКонфигурацииИРасширении.Predefined" id="73109c36-787b-4c75-ac12-b6a402ce28b2.1c" configVersion="686dea326016fd4aba9faac960f4c46900000000"/>
+		<Metadata name="Catalog.ДляПроверкиУдаления" id="4ae0a057-6292-4e6f-ad31-f75e72ce2094" configVersion="5b51c453d7efbe41a3320e422d4acbf400000000">
+			<Metadata name="Catalog.ДляПроверкиУдаления.TabularSection.ТабличнаяЧасть1" id="0763ae9d-809f-4c40-9676-396976ef7b63"/>
+			<Metadata name="Catalog.ДляПроверкиУдаления.Attribute.Реквизит1" id="188fb51e-0840-4065-8b34-86df17a3a203"/>
+			<Metadata name="Catalog.ДляПроверкиУдаления.TabularSection.ТабличнаяЧасть1.Attribute.Реквизит1" id="820f39b9-61ce-4cc3-a41c-97ae33da3989"/>
+		</Metadata>
+		<Metadata name="Catalog.ДляПроверкиУдаления.Form.ФормаСписка" id="dd46b7c3-1bed-43ec-9b02-84325b61b6c3" configVersion="ae065457d80285479f886085a3065e0100000000"/>
+		<Metadata name="Catalog.ДляПроверкиУдаления.Form.ФормаСписка.Form" id="dd46b7c3-1bed-43ec-9b02-84325b61b6c3.0" configVersion="8a84bf7f4f4e154eaff563a0bee68b9e00000000"/>
+		<Metadata name="Catalog.ДляПроверкиУдаления.Form.ФормаЭлемента" id="f2bf9a4c-058e-4001-ade4-79f8339594d3" configVersion="a318b22c8b14d44480533d8e106984d200000000"/>
+		<Metadata name="Catalog.ДляПроверкиУдаления.Form.ФормаЭлемента.Form" id="f2bf9a4c-058e-4001-ade4-79f8339594d3.0" configVersion="c8252e5188215645b56a8b02c8b1c2d500000000"/>
+		<Metadata name="Catalog.ТолькоВКонфигурации" id="a74298d4-3fb5-45f1-a275-5e53b1c4847b" configVersion="8135fc73f14f614e863400af55f03ed000000000">
+			<Metadata name="Catalog.ТолькоВКонфигурации.TabularSection.ТабличнаяЧасть1.Attribute.Реквизит1" id="0c41aa62-e541-4d83-8b9a-7cd1b20781e4"/>
+			<Metadata name="Catalog.ТолькоВКонфигурации.TabularSection.ТабличнаяЧасть1" id="d86f388c-d51d-44fb-8bd6-d93338dd8f96"/>
+			<Metadata name="Catalog.ТолькоВКонфигурации.Attribute.Реквизит1" id="fb14bc1b-a9df-4b3c-9a30-d8e6e1ba7d62"/>
+		</Metadata>
+		<Metadata name="Catalog.ТолькоВКонфигурации.Form.ФормаВыбора" id="c585b914-fb39-4aff-8588-01aeed87dc14" configVersion="cde3efdd6576eb4b8dece16e3386df5500000000"/>
+		<Metadata name="Catalog.ТолькоВКонфигурации.Form.ФормаВыбора.Form" id="c585b914-fb39-4aff-8588-01aeed87dc14.0" configVersion="b00605bc50c6b64eab9e43181de3e2d000000000"/>
+		<Metadata name="Catalog.ТолькоВКонфигурации.Form.ФормаСписка" id="5347b2e4-7e63-4ed0-9d80-5cb6b7c01fea" configVersion="840a2232692f614a819e677a2dac59f400000000"/>
+		<Metadata name="Catalog.ТолькоВКонфигурации.Form.ФормаСписка.Form" id="5347b2e4-7e63-4ed0-9d80-5cb6b7c01fea.0" configVersion="19858c1c802910478cb129ee9fd7d3d500000000"/>
+		<Metadata name="Catalog.ТолькоВКонфигурации.Form.ФормаЭлемента" id="f19ab2d3-847c-4203-bf40-a8829fe2fa9b" configVersion="c278efb21fbf114b98e98ed9c3e9845a00000000"/>
+		<Metadata name="Catalog.ТолькоВКонфигурации.Form.ФормаЭлемента.Form" id="f19ab2d3-847c-4203-bf40-a8829fe2fa9b.0" configVersion="4c2ee17fa99d2347a380098ced9ad8c800000000"/>
+		<Metadata name="CommonModule.ОбщийМодульНаСервереБезИзменений" id="3cd9fa0e-bcac-454a-a279-eedb811fbcaa" configVersion="a2e57775bcb6a240a7e1766a716b893700000000"/>
+		<Metadata name="CommonModule.ОбщийМодульНаСервереБезИзменений.Module" id="3cd9fa0e-bcac-454a-a279-eedb811fbcaa.0" configVersion="0755781f5d15ca40977a83cbbf74e31800000000"/>
+		<Metadata name="CommonModule.ОбщийМодульНаСервереБудутЗаимвствования" id="098a0156-64b1-43bd-a570-78e7785efbe0" configVersion="17d8b9e666b2f44d98aa2aa1eb65997800000000"/>
+		<Metadata name="CommonModule.ОбщийМодульНаСервереПроверкаУдаления" id="371d6cec-b7a5-471b-9c09-6d4e7bce7888" configVersion="ffa90f08b9738a42904a20871271985500000000"/>
+		<Metadata name="CommonModule.ОбщийМодульНаСервереПроверкаУдаления.Module" id="371d6cec-b7a5-471b-9c09-6d4e7bce7888.0" configVersion="4a2b50eda8b16046806840c704ca7f3300000000"/>
+		<Metadata name="Configuration.Конфигурация" id="a7e19f6a-91e5-4311-a9f3-9f884a8a738c" configVersion="f0a171c17d5bf14b9e59505176e54c3300000000"/>
+		<Metadata name="Document.ВКонфигурацииИРасширении" id="c3f39231-b498-424f-adba-08c8dad9f0b7" configVersion="f8ef12221c04d54aaa825536674a6e2800000000">
+			<Metadata name="Document.ВКонфигурацииИРасширении.TabularSection.ВКонфигурацииИРасширении_64" id="023a0c19-99e9-4b6f-bd22-59ccb2f5b70e"/>
+			<Metadata name="Document.ВКонфигурацииИРасширении.Attribute.ДляПроверкиУдаления_61" id="240687fe-fd9b-42a1-8c25-466555d884ff"/>
+			<Metadata name="Document.ВКонфигурацииИРасширении.TabularSection.ВКонфигурацииИРасширении_64.Attribute.ВКонфигурацииИРасширении_67" id="92c2b798-1d71-4ccd-a4ee-c8ad20fdd4cf"/>
+			<Metadata name="Document.ВКонфигурацииИРасширении.Attribute.ТолькоВКонфигурации_61" id="b0f264b7-06d3-4bfa-8c10-df7783b1c38d"/>
+			<Metadata name="Document.ВКонфигурацииИРасширении.Attribute.ВКонфигурацииИРасширении_61" id="e0c9ffce-2a4f-487a-a1bc-447a20fb791d"/>
+			<Metadata name="Document.ВКонфигурацииИРасширении.TabularSection.ВКонфигурацииИРасширении_64.Attribute.ТолькоВКонфигурации_67" id="e741b57a-93f1-4aa9-a7c0-fdb1f88cbf2a"/>
+		</Metadata>
+		<Metadata name="Document.ВКонфигурацииИРасширении.AdditionalIndexes" id="c3f39231-b498-424f-adba-08c8dad9f0b7.3" configVersion="c219bec2a3e52a4da42cb3553e41686900000000"/>
+		<Metadata name="Document.ВКонфигурацииИРасширении.Form.ФормаВыбора" id="7149bc05-7059-4e1c-9ce3-a02830323d16" configVersion="883e2865b7c63d4bbe57e7b1f0ea703f00000000"/>
+		<Metadata name="Document.ВКонфигурацииИРасширении.Form.ФормаВыбора.Form" id="7149bc05-7059-4e1c-9ce3-a02830323d16.0" configVersion="696c250aeb1529479aef948556f7071400000000"/>
+		<Metadata name="Document.ВКонфигурацииИРасширении.Form.ФормаДокумента" id="e9eb3990-efc0-4c2b-93e8-37879dfa7ca2" configVersion="d2566a6f84e199409597bc96a9e5e5bf00000000"/>
+		<Metadata name="Document.ВКонфигурацииИРасширении.Form.ФормаДокумента.Form" id="e9eb3990-efc0-4c2b-93e8-37879dfa7ca2.0" configVersion="2757dc985343ef4b8cc874e6bd6d6f1400000000"/>
+		<Metadata name="Document.ВКонфигурацииИРасширении.Form.ФормаСписка" id="23612dbd-6fc0-421d-bfdc-d0c7d054e231" configVersion="6e283b2f5420f846841120fc416e2dd300000000"/>
+		<Metadata name="Document.ВКонфигурацииИРасширении.Form.ФормаСписка.Form" id="23612dbd-6fc0-421d-bfdc-d0c7d054e231.0" configVersion="3f6178a40c8bf04594a37024af78245200000000"/>
+		<Metadata name="Document.ВКонфигурацииИРасширении.Help" id="c3f39231-b498-424f-adba-08c8dad9f0b7.1" configVersion="92a58738d5bb5e428ee369275909f93f00000000"/>
+		<Metadata name="Document.ВКонфигурацииИРасширении.ManagerModule" id="c3f39231-b498-424f-adba-08c8dad9f0b7.2" configVersion="0bd34a9a177f0c43a95a8c9725fecfbb00000000"/>
+		<Metadata name="Document.ВКонфигурацииИРасширении.ObjectModule" id="c3f39231-b498-424f-adba-08c8dad9f0b7.0" configVersion="e0c99cfa94e06748b3a8e078f8c591f400000000"/>
+		<Metadata name="Document.ДляПроверкиУдаления" id="9d273f31-7f55-4074-8631-558f8d2c41a9" configVersion="f4eb4756d89af34f937022406c0b1e1b00000000">
+			<Metadata name="Document.ДляПроверкиУдаления.TabularSection.ТолькоВКонфигурации_22.Attribute.ВКонфигурацииИРасширении_4" id="143f23ef-f305-4307-8650-0587fcdb4158"/>
+			<Metadata name="Document.ДляПроверкиУдаления.Attribute.ДляПроверкиУдаления" id="1c52ca7b-d695-4925-afce-61b1b8a48957"/>
+			<Metadata name="Document.ДляПроверкиУдаления.Attribute.ВКонфигурацииИРасширении" id="418824ff-344e-4304-9b14-f64a2a0f3d72"/>
+			<Metadata name="Document.ДляПроверкиУдаления.TabularSection.ТолькоВКонфигурации_22.Attribute.ТолькоВКонфигурации_4" id="4586548e-6d5b-4167-b960-67035dda6e2b"/>
+			<Metadata name="Document.ДляПроверкиУдаления.TabularSection.ТолькоВКонфигурации_22.Attribute.ДляПроверкиУдаления_4" id="4f225ca5-2566-401c-a818-3ba2163bd055"/>
+			<Metadata name="Document.ДляПроверкиУдаления.TabularSection.ВКонфигурацииИРасширении_22.Attribute.ТолькоВКонфигурации_5" id="53a9e446-ed2d-4303-ab2d-570a4c412a44"/>
+			<Metadata name="Document.ДляПроверкиУдаления.TabularSection.ДляПроверкиУдаления_22.Attribute.ДляПроверкиУдаления_3" id="5e48e072-ed9d-4525-b3d5-1e0f0782f1a0"/>
+			<Metadata name="Document.ДляПроверкиУдаления.TabularSection.ДляПроверкиУдаления_22.Attribute.ТолькоВКонфигурации_3" id="76c81c37-0f6c-48c8-add2-3ccf1450f9b0"/>
+			<Metadata name="Document.ДляПроверкиУдаления.TabularSection.ДляПроверкиУдаления_22" id="85662b4f-af6a-4828-8d1f-d36d04b21b04"/>
+			<Metadata name="Document.ДляПроверкиУдаления.TabularSection.ДляПроверкиУдаления_22.Attribute.ВКонфигурацииИРасширении_3" id="913aa6ef-05e2-4cf8-a7d6-3a8b3169616b"/>
+			<Metadata name="Document.ДляПроверкиУдаления.TabularSection.ВКонфигурацииИРасширении_22.Attribute.ДляПроверкиУдаления_5" id="bb9dbdd7-b575-42b6-8f5e-a030ea65d507"/>
+			<Metadata name="Document.ДляПроверкиУдаления.Attribute.ТолькоВКонфигурации" id="c792b363-a1be-45b8-9e72-cfa5ca5e6d49"/>
+			<Metadata name="Document.ДляПроверкиУдаления.TabularSection.ТолькоВКонфигурации_22" id="dd35db9c-2102-4309-883d-89614cf7727c"/>
+			<Metadata name="Document.ДляПроверкиУдаления.TabularSection.ВКонфигурацииИРасширении_22.Attribute.ВКонфигурацииИРасширении_5" id="ec131afb-ab52-4fff-a7e3-11d8387b84ee"/>
+			<Metadata name="Document.ДляПроверкиУдаления.TabularSection.ВКонфигурацииИРасширении_22" id="fd492962-d4c9-4245-bfb0-5e18ae3e5819"/>
+		</Metadata>
+		<Metadata name="Document.ДляПроверкиУдаления.AdditionalIndexes" id="9d273f31-7f55-4074-8631-558f8d2c41a9.3" configVersion="c8367de1ab518c43a8f818f11a4fd73200000000"/>
+		<Metadata name="Document.ДляПроверкиУдаления.Form.ВКонфигурацииИРасширении_6" id="4c9c6d71-b610-4439-86fb-ed58d006e897" configVersion="832dda2c2a9e1d46b9d94f79068f397b00000000"/>
+		<Metadata name="Document.ДляПроверкиУдаления.Form.ВКонфигурацииИРасширении_6.Form" id="4c9c6d71-b610-4439-86fb-ed58d006e897.0" configVersion="2afa22995c7c93499dd108a3342845a500000000"/>
+		<Metadata name="Document.ДляПроверкиУдаления.Form.ВКонфигурацииИРасширении_6.Help" id="4c9c6d71-b610-4439-86fb-ed58d006e897.1" configVersion="04a34e566ccf254ea3a95fdf73ea025700000000"/>
+		<Metadata name="Document.ДляПроверкиУдаления.Form.ДляПроверкиУдаления_6" id="9a2f95ba-f979-4921-84e9-c6b1054e36e0" configVersion="2049c15554e09f4287f378563b233da000000000"/>
+		<Metadata name="Document.ДляПроверкиУдаления.Form.ДляПроверкиУдаления_6.Form" id="9a2f95ba-f979-4921-84e9-c6b1054e36e0.0" configVersion="994cbaf3015088408d3e858cc8214f6200000000"/>
+		<Metadata name="Document.ДляПроверкиУдаления.Form.ДляПроверкиУдаления_6.Help" id="9a2f95ba-f979-4921-84e9-c6b1054e36e0.1" configVersion="68b4408595549a48a47e11f77b72194e00000000"/>
+		<Metadata name="Document.ДляПроверкиУдаления.Form.ТолькоВКонфигурации_6" id="f579cf50-cbc7-479c-8177-4addc3c0fe2c" configVersion="f73d100ed624a640a0f22a8857c5f0cb00000000"/>
+		<Metadata name="Document.ДляПроверкиУдаления.Form.ТолькоВКонфигурации_6.Form" id="f579cf50-cbc7-479c-8177-4addc3c0fe2c.0" configVersion="a3ab86c7ced7e24bbe9787db8c3301b600000000"/>
+		<Metadata name="Document.ДляПроверкиУдаления.Form.ТолькоВКонфигурации_6.Help" id="f579cf50-cbc7-479c-8177-4addc3c0fe2c.1" configVersion="6012cac1f5666a48b3b038964b39167b00000000"/>
+		<Metadata name="Document.ДляПроверкиУдаления.Form.ФормаСписка_6" id="2d55f27b-3f81-4778-868a-f0c42fc4a1ab" configVersion="a49c02a6c6a1454ca21b054c6874396a00000000"/>
+		<Metadata name="Document.ДляПроверкиУдаления.Form.ФормаСписка_6.Form" id="2d55f27b-3f81-4778-868a-f0c42fc4a1ab.0" configVersion="3e8db094f95c4d4e82c9d0814f02ee0500000000"/>
+		<Metadata name="Document.ДляПроверкиУдаления.Form.ФормаСписка_6.Help" id="2d55f27b-3f81-4778-868a-f0c42fc4a1ab.1" configVersion="4f6bc714f9b26f41b724a1ead28d520700000000"/>
+		<Metadata name="Document.ДляПроверкиУдаления.Help" id="9d273f31-7f55-4074-8631-558f8d2c41a9.1" configVersion="c845bcb48c11e44e8bcedf1815903bc400000000"/>
+		<Metadata name="Document.ДляПроверкиУдаления.ManagerModule" id="9d273f31-7f55-4074-8631-558f8d2c41a9.2" configVersion="e65d6decd86ea3448cd9c8174a870e7c00000000"/>
+		<Metadata name="Document.ДляПроверкиУдаления.ObjectModule" id="9d273f31-7f55-4074-8631-558f8d2c41a9.0" configVersion="70409b51ba830d4a9b61870527dee24b00000000"/>
+		<Metadata name="Document.ТолькоВКонфигурации" id="a31e2be1-8819-4c19-bf6a-f1f9df322144" configVersion="89afcf70255dd841b4d7a18d41ab21d300000000">
+			<Metadata name="Document.ТолькоВКонфигурации.TabularSection.ДляПроверкиУдаления_33.Attribute.ВКонфигурацииИРасширении_21" id="08eef826-80d0-47fb-bda3-fcc5225a7f27"/>
+			<Metadata name="Document.ТолькоВКонфигурации.TabularSection.ВКонфигурацииИРасширении_33" id="17620ff3-6f5f-4b30-be5e-1221d59b79c6"/>
+			<Metadata name="Document.ТолькоВКонфигурации.TabularSection.ВКонфигурацииИРасширении_33.Attribute.ВКонфигурацииИРасширении_31" id="2333d1dd-10a5-4583-bdf6-6677d2b9e37f"/>
+			<Metadata name="Document.ТолькоВКонфигурации.TabularSection.ВКонфигурацииИРасширении_33.Attribute.ДляПроверкиУдаления_31" id="31a1f1ab-4f9b-4c9a-890a-b95fe7558328"/>
+			<Metadata name="Document.ТолькоВКонфигурации.Attribute.ВКонфигурацииИРасширении_11" id="43406ff2-b89f-4cb5-afca-0b3dd35c2fe1"/>
+			<Metadata name="Document.ТолькоВКонфигурации.TabularSection.ДляПроверкиУдаления_33" id="463bab3b-d727-4acd-96eb-06071d8058a0"/>
+			<Metadata name="Document.ТолькоВКонфигурации.Attribute.ТолькоВКонфигурации_11" id="5e5a94e6-77e2-448c-99d0-c95f65f9e1c8"/>
+			<Metadata name="Document.ТолькоВКонфигурации.TabularSection.ВКонфигурацииИРасширении_33.Attribute.ТолькоВКонфигурации_31" id="64d6dc85-909b-4f2c-b681-ebbd6d57b501"/>
+			<Metadata name="Document.ТолькоВКонфигурации.TabularSection.ТолькоВКонфигурации_33.Attribute.ДляПроверкиУдаления_31" id="69e14977-acdf-449a-a944-1723a9a65ad7"/>
+			<Metadata name="Document.ТолькоВКонфигурации.TabularSection.ТолькоВКонфигурации_33" id="9a3bd81f-31da-44fa-9ccf-0f411f86fbed"/>
+			<Metadata name="Document.ТолькоВКонфигурации.Attribute.ДляПроверкиУдаления_11" id="a4cd816d-acfd-42dd-805a-2cf4ffbf88a4"/>
+			<Metadata name="Document.ТолькоВКонфигурации.TabularSection.ТолькоВКонфигурации_33.Attribute.ТолькоВКонфигурации_31" id="c20e00f4-84e5-4499-8074-3d28994d03ed"/>
+			<Metadata name="Document.ТолькоВКонфигурации.TabularSection.ДляПроверкиУдаления_33.Attribute.ТолькоВКонфигурации_21" id="e3286058-516a-41be-a1de-ee7b6ebdea4d"/>
+			<Metadata name="Document.ТолькоВКонфигурации.TabularSection.ДляПроверкиУдаления_33.Attribute.ДляПроверкиУдаления_21" id="f6f9b45e-fa08-4632-9726-1b2de4b1da8c"/>
+			<Metadata name="Document.ТолькоВКонфигурации.TabularSection.ТолькоВКонфигурации_33.Attribute.ВКонфигурацииИРасширении_31" id="ffac3341-330d-42f9-852c-2ddc82254bf6"/>
+		</Metadata>
+		<Metadata name="Document.ТолькоВКонфигурации.AdditionalIndexes" id="a31e2be1-8819-4c19-bf6a-f1f9df322144.3" configVersion="2a9878b94239c74591b5e973a26ed41500000000"/>
+		<Metadata name="Document.ТолькоВКонфигурации.Form.ВКонфигурацииИРасширении_43" id="4a860b73-602d-4aac-8431-a680386398cf" configVersion="7256b2a32ad3d944908253e106889d5200000000"/>
+		<Metadata name="Document.ТолькоВКонфигурации.Form.ВКонфигурацииИРасширении_43.Form" id="4a860b73-602d-4aac-8431-a680386398cf.0" configVersion="0a29b3b286430f4085e539d84f65e00100000000"/>
+		<Metadata name="Document.ТолькоВКонфигурации.Form.ВКонфигурацииИРасширении_43.Help" id="4a860b73-602d-4aac-8431-a680386398cf.1" configVersion="b8d53842fe6c314ea49cd98a0c74a9ac00000000"/>
+		<Metadata name="Document.ТолькоВКонфигурации.Form.ДляПроверкиУдаления_41" id="ffacce6a-2dbb-42df-a44d-ed7557f8d6cf" configVersion="16da5ca0e369614dac84f6e23cbac1ff00000000"/>
+		<Metadata name="Document.ТолькоВКонфигурации.Form.ДляПроверкиУдаления_41.Form" id="ffacce6a-2dbb-42df-a44d-ed7557f8d6cf.0" configVersion="4051d043848971478b3e2096150c84d800000000"/>
+		<Metadata name="Document.ТолькоВКонфигурации.Form.ДляПроверкиУдаления_41.Help" id="ffacce6a-2dbb-42df-a44d-ed7557f8d6cf.1" configVersion="38927c0e2b46bc418e926c38ba2afd2800000000"/>
+		<Metadata name="Document.ТолькоВКонфигурации.Form.ТолькоВКонфигурации_42" id="944c85a6-1d6e-4398-94f8-549dbf94fa47" configVersion="9187d572eb448847bd545c13a7dd3df600000000"/>
+		<Metadata name="Document.ТолькоВКонфигурации.Form.ТолькоВКонфигурации_42.Form" id="944c85a6-1d6e-4398-94f8-549dbf94fa47.0" configVersion="24fc23623b4f8b4fab9a84e7ad79bc0b00000000"/>
+		<Metadata name="Document.ТолькоВКонфигурации.Form.ТолькоВКонфигурации_42.Help" id="944c85a6-1d6e-4398-94f8-549dbf94fa47.1" configVersion="a88f29adeb1d78428ad2db85267504e100000000"/>
+		<Metadata name="Document.ТолькоВКонфигурации.Form.ФормаСписка_44" id="a8ab4d4e-6cba-4749-93ad-88e9aad25dd3" configVersion="1c596b9fa57c474a9d063ee43ca1e56300000000"/>
+		<Metadata name="Document.ТолькоВКонфигурации.Form.ФормаСписка_44.Form" id="a8ab4d4e-6cba-4749-93ad-88e9aad25dd3.0" configVersion="d8a0e72a15fcda48a7303623a6d875a600000000"/>
+		<Metadata name="Document.ТолькоВКонфигурации.Form.ФормаСписка_44.Help" id="a8ab4d4e-6cba-4749-93ad-88e9aad25dd3.1" configVersion="2f2a62038b141c43bbd710f3e3fd36e900000000"/>
+		<Metadata name="Document.ТолькоВКонфигурации.Help" id="a31e2be1-8819-4c19-bf6a-f1f9df322144.1" configVersion="502ffad7d7e2e0498522270f32fa6f7200000000"/>
+		<Metadata name="Document.ТолькоВКонфигурации.ManagerModule" id="a31e2be1-8819-4c19-bf6a-f1f9df322144.2" configVersion="85b8434bfb6fe14fb9edcd99012ce3b700000000"/>
+		<Metadata name="Document.ТолькоВКонфигурации.ObjectModule" id="a31e2be1-8819-4c19-bf6a-f1f9df322144.0" configVersion="301993b8875f734a81146c11255fc1cd00000000"/>
+		<Metadata name="InformationRegister.ВКонфигурацииИРасширении_18" id="882fd6df-87f3-4400-9263-b1d142214aed" configVersion="295b763018ebd6478b529918fc7b375d00000000">
+			<Metadata name="InformationRegister.ВКонфигурацииИРасширении_18.Attribute.ВКонфигурацииИРасширении_61" id="0ba6c569-a32b-4170-a728-322ef879051b"/>
+			<Metadata name="InformationRegister.ВКонфигурацииИРасширении_18.Attribute.ДляПроверкиУдаления_61" id="5610758d-356a-4362-89f0-047fd53219f4"/>
+			<Metadata name="InformationRegister.ВКонфигурацииИРасширении_18.Attribute.ТолькоВКонфигурации_61" id="af83dfa5-bbf8-4b75-a807-712cb461642c"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ВКонфигурацииИРасширении_18.AdditionalIndexes" id="882fd6df-87f3-4400-9263-b1d142214aed.3" configVersion="fb8ab95d9861c04694c2dd8c770c100400000000"/>
+		<Metadata name="InformationRegister.ВКонфигурацииИРасширении_18.Form.ВКонфигурацииИРасширении_2_67" id="f4c680b6-8515-40d8-a520-9780678f6a5c" configVersion="1ba71a8e48ca1e46a05119a19c2b8b9900000000"/>
+		<Metadata name="InformationRegister.ВКонфигурацииИРасширении_18.Form.ВКонфигурацииИРасширении_2_67.Form" id="f4c680b6-8515-40d8-a520-9780678f6a5c.0" configVersion="d7f7ca9f9764dc4b9bed5ad5b69e4a0200000000"/>
+		<Metadata name="InformationRegister.ВКонфигурацииИРасширении_18.Form.ВКонфигурацииИРасширении_2_67.Help" id="f4c680b6-8515-40d8-a520-9780678f6a5c.1" configVersion="3dde71198fd36a409e9416fb285e298200000000"/>
+		<Metadata name="InformationRegister.ВКонфигурацииИРасширении_18.Form.ДляПроверкиУдаления_2_67" id="c1e4c2ac-4e37-47f9-b6a9-ab111b695795" configVersion="70599e2e38617745acb3de0b02f7092a00000000"/>
+		<Metadata name="InformationRegister.ВКонфигурацииИРасширении_18.Form.ДляПроверкиУдаления_2_67.Form" id="c1e4c2ac-4e37-47f9-b6a9-ab111b695795.0" configVersion="3733cc906549424fb791e41b3754bb6e00000000"/>
+		<Metadata name="InformationRegister.ВКонфигурацииИРасширении_18.Form.ДляПроверкиУдаления_2_67.Help" id="c1e4c2ac-4e37-47f9-b6a9-ab111b695795.1" configVersion="5ccf25763f8aed4b8a14e55956d35d2b00000000"/>
+		<Metadata name="InformationRegister.ВКонфигурацииИРасширении_18.Form.ТолькоВКонфигурации_2_67" id="f554040e-b5ac-46e3-a92f-fda88b866ff6" configVersion="fb0e407fe0948d4289146341d018521100000000"/>
+		<Metadata name="InformationRegister.ВКонфигурацииИРасширении_18.Form.ТолькоВКонфигурации_2_67.Form" id="f554040e-b5ac-46e3-a92f-fda88b866ff6.0" configVersion="ffd260d388c86049a689ed537ea6bcd600000000"/>
+		<Metadata name="InformationRegister.ВКонфигурацииИРасширении_18.Form.ТолькоВКонфигурации_2_67.Help" id="f554040e-b5ac-46e3-a92f-fda88b866ff6.1" configVersion="896f471782fd5441b8795f18fb1772b900000000"/>
+		<Metadata name="InformationRegister.ВКонфигурацииИРасширении_18.Form.ФормаСписка_2_67" id="a25f26a9-f71b-47cd-b251-5bf7ac1b1d0b" configVersion="1a787eb2c591ad4a85be60c8425dd3ad00000000"/>
+		<Metadata name="InformationRegister.ВКонфигурацииИРасширении_18.Form.ФормаСписка_2_67.Form" id="a25f26a9-f71b-47cd-b251-5bf7ac1b1d0b.0" configVersion="031e0fcde53f2245b4bc2eae5efc352800000000"/>
+		<Metadata name="InformationRegister.ВКонфигурацииИРасширении_18.Form.ФормаСписка_2_67.Help" id="a25f26a9-f71b-47cd-b251-5bf7ac1b1d0b.1" configVersion="ad095d79d1ef654694b7de076744182700000000"/>
+		<Metadata name="InformationRegister.ВКонфигурацииИРасширении_18.Help" id="882fd6df-87f3-4400-9263-b1d142214aed.0" configVersion="156a5ca59ff8ca4694ba3727676cfd1b00000000"/>
+		<Metadata name="InformationRegister.ВКонфигурацииИРасширении_18.ManagerModule" id="882fd6df-87f3-4400-9263-b1d142214aed.2" configVersion="159dabf2bc5f0e4a8b71ef89fcaecfbb00000000"/>
+		<Metadata name="InformationRegister.ДляПроверкиУдаления_123" id="1fa7728d-3e61-4337-a995-5e61a5e54275" configVersion="a9354e3b6a76bd46aeb3da1c8182c35a00000000">
+			<Metadata name="InformationRegister.ДляПроверкиУдаления_123.Resource.Ресурс1" id="1d8279d6-dba0-4524-b28b-21075a56ab9b"/>
+			<Metadata name="InformationRegister.ДляПроверкиУдаления_123.Dimension.Измерение1" id="2952b6bf-1dd5-4edd-851c-be947d06f5da"/>
+			<Metadata name="InformationRegister.ДляПроверкиУдаления_123.Attribute.Реквизит1" id="81a0c4c2-987d-40a1-937b-d80d09b44ca0"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ДляПроверкиУдаления_123.AdditionalIndexes" id="1fa7728d-3e61-4337-a995-5e61a5e54275.3" configVersion="abc3fb97c166f0479792ed1c97e9d20e00000000"/>
+		<Metadata name="InformationRegister.ДляПроверкиУдаления_123.Form.ФормаСписка_6" id="302ffb02-769b-403a-b62d-253e14ebceff" configVersion="d15856a0726753498865bd3d2a548e5500000000"/>
+		<Metadata name="InformationRegister.ДляПроверкиУдаления_123.Form.ФормаСписка_6.Form" id="302ffb02-769b-403a-b62d-253e14ebceff.0" configVersion="00c2839394361f4f853a1df90a2238ab00000000"/>
+		<Metadata name="InformationRegister.ДляПроверкиУдаления_123.Form.ФормаСписка_6.Help" id="302ffb02-769b-403a-b62d-253e14ebceff.1" configVersion="dc4bedc55609384c9e0ea14113e03e9100000000"/>
+		<Metadata name="InformationRegister.ДляПроверкиУдаления_123.Help" id="1fa7728d-3e61-4337-a995-5e61a5e54275.0" configVersion="528f5049086cdf419e1f316ebb5b08c600000000"/>
+		<Metadata name="InformationRegister.ДляПроверкиУдаления_123.ManagerModule" id="1fa7728d-3e61-4337-a995-5e61a5e54275.2" configVersion="1f672d9fea9b4646b9deed30e191827700000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_17" id="517f3b87-a9b4-4534-b7b0-dc0c297fe466" configVersion="afe3d117b91ecc48b1f7fd21f120ded500000000">
+			<Metadata name="InformationRegister.ТолькоВКонфигурации_17.Resource.Ресурс1" id="cb022e49-4bfa-46d0-b7cd-3d168e454f6c"/>
+			<Metadata name="InformationRegister.ТолькоВКонфигурации_17.Attribute.Реквизит1" id="e28e33c3-4f93-414d-90f3-eae739e28f8c"/>
+			<Metadata name="InformationRegister.ТолькоВКонфигурации_17.Dimension.Измерение1" id="e2c3b27c-6105-4669-a7d0-8aa5f8deb7e7"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_17.AdditionalIndexes" id="517f3b87-a9b4-4534-b7b0-dc0c297fe466.3" configVersion="dab73740b6df37428ef7f46bea23a13b00000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_17.Form.ВКонфигурацииИРасширении_43" id="c48cdf86-12d4-4a96-a96b-d191556c4aed" configVersion="1dedf5806a23704db171d81b0900d01400000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_17.Form.ВКонфигурацииИРасширении_43.Form" id="c48cdf86-12d4-4a96-a96b-d191556c4aed.0" configVersion="2762340d7b907f42b602422f626aef2500000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_17.Form.ВКонфигурацииИРасширении_43.Help" id="c48cdf86-12d4-4a96-a96b-d191556c4aed.1" configVersion="84875ce417548743a93c0ff6e8ebc85600000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_17.Form.ДляПроверкиУдаления_41" id="de112dbb-cd22-4abd-946b-c776db9cef49" configVersion="4222a8136b8ee542b3f0cef6fe22db6800000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_17.Form.ДляПроверкиУдаления_41.Form" id="de112dbb-cd22-4abd-946b-c776db9cef49.0" configVersion="660ea90c23085540bbd25f5b9d6f3e8f00000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_17.Form.ДляПроверкиУдаления_41.Help" id="de112dbb-cd22-4abd-946b-c776db9cef49.1" configVersion="2f040e07308f244ebf8314174b3c778b00000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_17.Form.ТолькоВКонфигурации_42" id="65a38acf-5e09-4c11-9014-b3d8ba2756b6" configVersion="f11b0a58fc04104d8f8fd482bbba280100000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_17.Form.ТолькоВКонфигурации_42.Form" id="65a38acf-5e09-4c11-9014-b3d8ba2756b6.0" configVersion="e73e480b12037f49bbc375c2844ed51300000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_17.Form.ТолькоВКонфигурации_42.Help" id="65a38acf-5e09-4c11-9014-b3d8ba2756b6.1" configVersion="d976c83c5316974e886816bb22e3762800000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_17.Form.ФормаСписка_44" id="51a6b99c-d08c-46e8-9ea1-e5e3acd5967c" configVersion="4c27d0b0418cc048a5d8577fa369f56400000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_17.Form.ФормаСписка_44.Form" id="51a6b99c-d08c-46e8-9ea1-e5e3acd5967c.0" configVersion="add5a8f6a04e4e4d819a8fc17bf5c6e200000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_17.Form.ФормаСписка_44.Help" id="51a6b99c-d08c-46e8-9ea1-e5e3acd5967c.1" configVersion="5392ef0670330e4e868576e6a93a4aef00000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_17.Help" id="517f3b87-a9b4-4534-b7b0-dc0c297fe466.0" configVersion="4e7e3a9eb2734549a11f7b7ccd878d7d00000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_17.ManagerModule" id="517f3b87-a9b4-4534-b7b0-dc0c297fe466.2" configVersion="d5a450440a595d48bbeeb3369e69ac9d00000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_18" id="54dd7605-dd98-4394-ba68-97864529d3c2" configVersion="2b69c92c8e43b74babee196da2cdfb8100000000">
+			<Metadata name="InformationRegister.ТолькоВКонфигурации_18.Dimension.ТолькоВКонфигурации_111" id="20cafd83-f29d-4e42-9aae-1f37daeb994c"/>
+			<Metadata name="InformationRegister.ТолькоВКонфигурации_18.Resource.ВКонфигурацииИРасширении_11" id="80a80205-9144-4888-9d15-4978d3fbea1f"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_18.AdditionalIndexes" id="54dd7605-dd98-4394-ba68-97864529d3c2.3" configVersion="c5e275a7cf3c8f42b7cb383e1ee9dff400000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_18.Form.ВКонфигурацииИРасширении_43" id="f79f0b33-19ed-4aed-ad5d-1f1c173a1494" configVersion="eaa6cd54de86c64ea72f294d2279e79400000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_18.Form.ВКонфигурацииИРасширении_43.Form" id="f79f0b33-19ed-4aed-ad5d-1f1c173a1494.0" configVersion="5f6263f02979084ca539d708fd6be86800000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_18.Form.ВКонфигурацииИРасширении_43.Help" id="f79f0b33-19ed-4aed-ad5d-1f1c173a1494.1" configVersion="6d29351bd903b34681008d572e686e5500000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_18.Form.ДляПроверкиУдаления_41" id="575dd97a-fa6c-479b-b065-04c349d942ee" configVersion="2fd0ab005518034f8f425da8747aff3300000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_18.Form.ДляПроверкиУдаления_41.Form" id="575dd97a-fa6c-479b-b065-04c349d942ee.0" configVersion="93302245187b174bb45a0c7920e248ce00000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_18.Form.ДляПроверкиУдаления_41.Help" id="575dd97a-fa6c-479b-b065-04c349d942ee.1" configVersion="eb9e2d4310b50642bda7ca51ffa9a18100000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_18.Form.ТолькоВКонфигурации_42" id="66a1461c-54fa-435a-89e7-8395e79f2093" configVersion="2ec0c97b5ee19e41b2919e0b1c8cd72300000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_18.Form.ТолькоВКонфигурации_42.Form" id="66a1461c-54fa-435a-89e7-8395e79f2093.0" configVersion="b0184eccff0aa043b01aacb422f7761f00000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_18.Form.ТолькоВКонфигурации_42.Help" id="66a1461c-54fa-435a-89e7-8395e79f2093.1" configVersion="67037769061fdc4f9c07a449b9fd229000000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_18.Form.ФормаСписка_44" id="a8515a45-53f0-4303-b470-ff32bfb515ba" configVersion="42c7e700fc5e7246b0de1758e09e3bbb00000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_18.Form.ФормаСписка_44.Form" id="a8515a45-53f0-4303-b470-ff32bfb515ba.0" configVersion="8c06723ade53cc4baf20924a19ffb7ef00000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_18.Form.ФормаСписка_44.Help" id="a8515a45-53f0-4303-b470-ff32bfb515ba.1" configVersion="4c4ea579392e9f43ae0e5b9bf922066a00000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_18.Help" id="54dd7605-dd98-4394-ba68-97864529d3c2.0" configVersion="5dcbb026a4819b41b3273244d9ee00f300000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_18.ManagerModule" id="54dd7605-dd98-4394-ba68-97864529d3c2.2" configVersion="69c399bba583b64cb9a9cae3e20bd48700000000"/>
+		<Metadata name="InformationRegister.ТолькоВКонфигурации_18.RecordSetModule" id="54dd7605-dd98-4394-ba68-97864529d3c2.1" configVersion="441cca41e5548746914cb11d0a868c4100000000"/>
+		<Metadata name="Language.Русский" id="2b3f9719-e3be-4ff8-a49b-3fc705ebf4b5" configVersion="2e0b7a552ea1094d83ed367d4d26c7e000000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>

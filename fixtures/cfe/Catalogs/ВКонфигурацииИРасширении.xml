@@ -1,0 +1,162 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Catalog uuid="7ac2955d-34c4-4d6c-a8b8-c33632b9a911">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ВКонфигурацииИРасширении" category="Object">
+				<xr:TypeId>0990f448-d46e-4489-9f6c-5e699ecc12fe</xr:TypeId>
+				<xr:ValueId>5b0da698-f593-44d1-b598-7d74571e4b4a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ВКонфигурацииИРасширении" category="Ref">
+				<xr:TypeId>76c6e173-d789-4cc0-bc16-eeab55cad3f9</xr:TypeId>
+				<xr:ValueId>e99c59db-b82c-4bb0-a21b-2356f0fbe4f0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ВКонфигурацииИРасширении" category="Selection">
+				<xr:TypeId>8432016d-258f-453c-bc77-1e14e6d0a37e</xr:TypeId>
+				<xr:ValueId>418a49b3-1590-4448-bcc8-fb093d689ca3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ВКонфигурацииИРасширении" category="List">
+				<xr:TypeId>88bedfe9-2eaa-484b-90d0-395130e95e33</xr:TypeId>
+				<xr:ValueId>28feea5b-4a7d-4cb9-88d7-485a0e80dc9d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ВКонфигурацииИРасширении" category="Manager">
+				<xr:TypeId>70abf3fc-6a68-4eac-a19e-2ddd0b6a6fa7</xr:TypeId>
+				<xr:ValueId>a5811802-4355-408b-bc16-e0864f3470e5</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВКонфигурацииИРасширении</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>73109c36-787b-4c75-ac12-b6a402ce28b2</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="fe1cc5f5-783a-418c-bba2-feec45673dba">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Реквизит1</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>b6f40358-898c-4e41-9b9e-a0568b5d27f3</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>10</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="5badfbe5-aef7-47e1-8ab7-dd69c32f1170">
+				<Properties>
+					<Name>ПрефиксРасширения1_Реквизит2</Name>
+					<Synonym/>
+					<Comment/>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>10</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+					<PasswordMode>false</PasswordMode>
+					<Format/>
+					<EditFormat/>
+					<ToolTip/>
+					<MarkNegatives>false</MarkNegatives>
+					<Mask/>
+					<MultiLine>false</MultiLine>
+					<ExtendedEdit>false</ExtendedEdit>
+					<MinValue xsi:nil="true"/>
+					<MaxValue xsi:nil="true"/>
+					<FillFromFillingValue>false</FillFromFillingValue>
+					<FillValue xsi:type="xs:string"/>
+					<FillChecking>DontCheck</FillChecking>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<ChoiceParameterLinks/>
+					<ChoiceParameters/>
+					<QuickChoice>Auto</QuickChoice>
+					<CreateOnInput>Auto</CreateOnInput>
+					<ChoiceForm/>
+					<LinkByType/>
+					<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+					<Use>ForItem</Use>
+					<Indexing>DontIndex</Indexing>
+					<FullTextSearch>Use</FullTextSearch>
+					<DataHistory>Use</DataHistory>
+				</Properties>
+			</Attribute>
+			<TabularSection uuid="af5f0000-3dc8-4581-8073-5af02d2456a9">
+				<InternalInfo>
+					<xr:GeneratedType name="CatalogTabularSection.ВКонфигурацииИРасширении.ТабличнаяЧасть1" category="TabularSection">
+						<xr:TypeId>b617c5e7-849e-45b6-9e87-391aeb09475b</xr:TypeId>
+						<xr:ValueId>26847888-6a31-44f4-b3f1-065178a298e3</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="CatalogTabularSectionRow.ВКонфигурацииИРасширении.ТабличнаяЧасть1" category="TabularSectionRow">
+						<xr:TypeId>c8c87995-e548-4ce9-a034-6201cb789216</xr:TypeId>
+						<xr:ValueId>f5342461-4291-4bbc-a265-f6a6bcba4a41</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ТабличнаяЧасть1</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>41a341b0-8adf-4185-a397-158f26dcb6d9</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="010fdc10-0b6c-453b-a59e-9635d51cf9cf">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Реквизит1</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>27a00744-de82-42ea-8f6b-6e80dfb636a5</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:string</v8:Type>
+								<v8:StringQualifiers>
+									<v8:Length>10</v8:Length>
+									<v8:AllowedLength>Variable</v8:AllowedLength>
+								</v8:StringQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="64ce2516-8409-4a63-a3d7-f9e123b1cab7">
+						<Properties>
+							<Name>ПрефиксРасширения1_Реквизит2</Name>
+							<Synonym/>
+							<Comment/>
+							<Type>
+								<v8:Type>xs:string</v8:Type>
+								<v8:StringQualifiers>
+									<v8:Length>10</v8:Length>
+									<v8:AllowedLength>Variable</v8:AllowedLength>
+								</v8:StringQualifiers>
+							</Type>
+							<PasswordMode>false</PasswordMode>
+							<Format/>
+							<EditFormat/>
+							<ToolTip/>
+							<MarkNegatives>false</MarkNegatives>
+							<Mask/>
+							<MultiLine>false</MultiLine>
+							<ExtendedEdit>false</ExtendedEdit>
+							<MinValue xsi:nil="true"/>
+							<MaxValue xsi:nil="true"/>
+							<FillChecking>DontCheck</FillChecking>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<ChoiceParameterLinks/>
+							<ChoiceParameters/>
+							<QuickChoice>Auto</QuickChoice>
+							<CreateOnInput>Auto</CreateOnInput>
+							<ChoiceForm/>
+							<LinkByType/>
+							<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+							<Indexing>DontIndex</Indexing>
+							<FullTextSearch>Use</FullTextSearch>
+							<DataHistory>Use</DataHistory>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

@@ -1,0 +1,298 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Номер" id="1">
+			<DataPath>Объект.Number</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Дата" id="5">
+			<DataPath>Объект.Date</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДатаКонтекстноеМеню" id="6"/>
+			<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="7"/>
+		</InputField>
+		<InputField name="ДляПроверкиУдаления_61" id="9">
+			<DataPath>Объект.ДляПроверкиУдаления_61</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДляПроверкиУдаления_61КонтекстноеМеню" id="10"/>
+			<ExtendedTooltip name="ДляПроверкиУдаления_61РасширеннаяПодсказка" id="11"/>
+		</InputField>
+		<InputField name="ТолькоВКонфигурации_61" id="13">
+			<DataPath>Объект.ТолькоВКонфигурации_61</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ТолькоВКонфигурации_61КонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ТолькоВКонфигурации_61РасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<InputField name="ВКонфигурацииИРасширении_61" id="17">
+			<DataPath>Объект.ВКонфигурацииИРасширении_61</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ВКонфигурацииИРасширении_61КонтекстноеМеню" id="18"/>
+			<ExtendedTooltip name="ВКонфигурацииИРасширении_61РасширеннаяПодсказка" id="19"/>
+		</InputField>
+		<Pages name="Страницы" id="21">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="22"/>
+			<ChildItems>
+				<Page name="ГруппаДляПроверкиУдаления_62" id="23">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Для проверки удаления 62</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаДляПроверкиУдаления_62РасширеннаяПодсказка" id="24"/>
+					<ChildItems>
+						<Table name="ДляПроверкиУдаления_62" id="25">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>1/0:a9ad146a-74ce-42ba-b6d9-03777de7a987</DataPath>
+							<ShowCommandBar>auto</ShowCommandBar>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ДляПроверкиУдаления_62КонтекстноеМеню" id="26"/>
+							<AutoCommandBar name="ДляПроверкиУдаления_62КоманднаяПанель" id="27"/>
+							<ExtendedTooltip name="ДляПроверкиУдаления_62РасширеннаяПодсказка" id="28"/>
+							<SearchStringAddition name="ДляПроверкиУдаления_62СтрокаПоиска" id="29">
+								<AdditionSource>
+									<Item>ДляПроверкиУдаления_62</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДляПроверкиУдаления_62СтрокаПоискаКонтекстноеМеню" id="30"/>
+								<ExtendedTooltip name="ДляПроверкиУдаления_62СтрокаПоискаРасширеннаяПодсказка" id="31"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ДляПроверкиУдаления_62СостояниеПросмотра" id="32">
+								<AdditionSource>
+									<Item>ДляПроверкиУдаления_62</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДляПроверкиУдаления_62СостояниеПросмотраКонтекстноеМеню" id="33"/>
+								<ExtendedTooltip name="ДляПроверкиУдаления_62СостояниеПросмотраРасширеннаяПодсказка" id="34"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ДляПроверкиУдаления_62УправлениеПоиском" id="35">
+								<AdditionSource>
+									<Item>ДляПроверкиУдаления_62</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ДляПроверкиУдаления_62УправлениеПоискомКонтекстноеМеню" id="36"/>
+								<ExtendedTooltip name="ДляПроверкиУдаления_62УправлениеПоискомРасширеннаяПодсказка" id="37"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ДляПроверкиУдаления_62НомерСтроки" id="46">
+									<DataPath>1/0:a9ad146a-74ce-42ba-b6d9-03777de7a987/-2</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДляПроверкиУдаления_62НомерСтрокиКонтекстноеМеню" id="47"/>
+									<ExtendedTooltip name="ДляПроверкиУдаления_62НомерСтрокиРасширеннаяПодсказка" id="48"/>
+								</LabelField>
+								<InputField name="ДляПроверкиУдаления_62ДляПроверкиУдаления_65" id="50">
+									<DataPath>1/0:a9ad146a-74ce-42ba-b6d9-03777de7a987/0:1bb3cd6d-6586-4cbc-9a57-58178e5b1e77</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДляПроверкиУдаления_62ДляПроверкиУдаления_65КонтекстноеМеню" id="51"/>
+									<ExtendedTooltip name="ДляПроверкиУдаления_62ДляПроверкиУдаления_65РасширеннаяПодсказка" id="52"/>
+								</InputField>
+								<InputField name="ДляПроверкиУдаления_62ТолькоВКонфигурации_65" id="54">
+									<DataPath>1/0:a9ad146a-74ce-42ba-b6d9-03777de7a987/0:38cced59-0b53-4eb4-9d6c-aaba759fa96c</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДляПроверкиУдаления_62ТолькоВКонфигурации_65КонтекстноеМеню" id="55"/>
+									<ExtendedTooltip name="ДляПроверкиУдаления_62ТолькоВКонфигурации_65РасширеннаяПодсказка" id="56"/>
+								</InputField>
+								<InputField name="ДляПроверкиУдаления_62ВКонфигурацииИРасширении_65" id="58">
+									<DataPath>1/0:a9ad146a-74ce-42ba-b6d9-03777de7a987/0:4fee6aa3-0e34-4293-a44b-932d9ebb6be5</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДляПроверкиУдаления_62ВКонфигурацииИРасширении_65КонтекстноеМеню" id="59"/>
+									<ExtendedTooltip name="ДляПроверкиУдаления_62ВКонфигурацииИРасширении_65РасширеннаяПодсказка" id="60"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаТолькоВКонфигурации_63" id="62">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Только в конфигурации 63</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаТолькоВКонфигурации_63РасширеннаяПодсказка" id="63"/>
+					<ChildItems>
+						<Table name="ТолькоВКонфигурации_63" id="64">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>1/0:f8b14da8-3602-4d21-8a8e-57851b04b728</DataPath>
+							<ShowCommandBar>auto</ShowCommandBar>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ТолькоВКонфигурации_63КонтекстноеМеню" id="65"/>
+							<AutoCommandBar name="ТолькоВКонфигурации_63КоманднаяПанель" id="66"/>
+							<ExtendedTooltip name="ТолькоВКонфигурации_63РасширеннаяПодсказка" id="67"/>
+							<SearchStringAddition name="ТолькоВКонфигурации_63СтрокаПоиска" id="68">
+								<AdditionSource>
+									<Item>ТолькоВКонфигурации_63</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТолькоВКонфигурации_63СтрокаПоискаКонтекстноеМеню" id="69"/>
+								<ExtendedTooltip name="ТолькоВКонфигурации_63СтрокаПоискаРасширеннаяПодсказка" id="70"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ТолькоВКонфигурации_63СостояниеПросмотра" id="71">
+								<AdditionSource>
+									<Item>ТолькоВКонфигурации_63</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТолькоВКонфигурации_63СостояниеПросмотраКонтекстноеМеню" id="72"/>
+								<ExtendedTooltip name="ТолькоВКонфигурации_63СостояниеПросмотраРасширеннаяПодсказка" id="73"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ТолькоВКонфигурации_63УправлениеПоиском" id="74">
+								<AdditionSource>
+									<Item>ТолькоВКонфигурации_63</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ТолькоВКонфигурации_63УправлениеПоискомКонтекстноеМеню" id="75"/>
+								<ExtendedTooltip name="ТолькоВКонфигурации_63УправлениеПоискомРасширеннаяПодсказка" id="76"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ТолькоВКонфигурации_63НомерСтроки" id="85">
+									<DataPath>1/0:f8b14da8-3602-4d21-8a8e-57851b04b728/-2</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТолькоВКонфигурации_63НомерСтрокиКонтекстноеМеню" id="86"/>
+									<ExtendedTooltip name="ТолькоВКонфигурации_63НомерСтрокиРасширеннаяПодсказка" id="87"/>
+								</LabelField>
+								<InputField name="ТолькоВКонфигурации_63ДляПроверкиУдаления_66" id="89">
+									<DataPath>1/0:f8b14da8-3602-4d21-8a8e-57851b04b728/0:000c916a-1773-4c53-8b4d-0119aaa66569</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТолькоВКонфигурации_63ДляПроверкиУдаления_66КонтекстноеМеню" id="90"/>
+									<ExtendedTooltip name="ТолькоВКонфигурации_63ДляПроверкиУдаления_66РасширеннаяПодсказка" id="91"/>
+								</InputField>
+								<InputField name="ТолькоВКонфигурации_63ТолькоВКонфигурации_66" id="93">
+									<DataPath>1/0:f8b14da8-3602-4d21-8a8e-57851b04b728/0:91269271-4b2e-4727-bf15-a7e4711cc802</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТолькоВКонфигурации_63ТолькоВКонфигурации_66КонтекстноеМеню" id="94"/>
+									<ExtendedTooltip name="ТолькоВКонфигурации_63ТолькоВКонфигурации_66РасширеннаяПодсказка" id="95"/>
+								</InputField>
+								<InputField name="ТолькоВКонфигурации_63ВКонфигурацииИРасширении_66" id="97">
+									<DataPath>1/0:f8b14da8-3602-4d21-8a8e-57851b04b728/0:0dd9640d-5bcc-4d1c-b204-14e3f660b723</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТолькоВКонфигурации_63ВКонфигурацииИРасширении_66КонтекстноеМеню" id="98"/>
+									<ExtendedTooltip name="ТолькоВКонфигурации_63ВКонфигурацииИРасширении_66РасширеннаяПодсказка" id="99"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаВКонфигурацииИРасширении_64" id="101">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>В конфигурации и расширении 64</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаВКонфигурацииИРасширении_64РасширеннаяПодсказка" id="102"/>
+					<ChildItems>
+						<Table name="ВКонфигурацииИРасширении_64" id="103">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.ВКонфигурацииИРасширении_64</DataPath>
+							<ShowCommandBar>auto</ShowCommandBar>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ВКонфигурацииИРасширении_64КонтекстноеМеню" id="104"/>
+							<AutoCommandBar name="ВКонфигурацииИРасширении_64КоманднаяПанель" id="105"/>
+							<ExtendedTooltip name="ВКонфигурацииИРасширении_64РасширеннаяПодсказка" id="106"/>
+							<SearchStringAddition name="ВКонфигурацииИРасширении_64СтрокаПоиска" id="107">
+								<AdditionSource>
+									<Item>ВКонфигурацииИРасширении_64</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ВКонфигурацииИРасширении_64СтрокаПоискаКонтекстноеМеню" id="108"/>
+								<ExtendedTooltip name="ВКонфигурацииИРасширении_64СтрокаПоискаРасширеннаяПодсказка" id="109"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ВКонфигурацииИРасширении_64СостояниеПросмотра" id="110">
+								<AdditionSource>
+									<Item>ВКонфигурацииИРасширении_64</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ВКонфигурацииИРасширении_64СостояниеПросмотраКонтекстноеМеню" id="111"/>
+								<ExtendedTooltip name="ВКонфигурацииИРасширении_64СостояниеПросмотраРасширеннаяПодсказка" id="112"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ВКонфигурацииИРасширении_64УправлениеПоиском" id="113">
+								<AdditionSource>
+									<Item>ВКонфигурацииИРасширении_64</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ВКонфигурацииИРасширении_64УправлениеПоискомКонтекстноеМеню" id="114"/>
+								<ExtendedTooltip name="ВКонфигурацииИРасширении_64УправлениеПоискомРасширеннаяПодсказка" id="115"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ВКонфигурацииИРасширении_64НомерСтроки" id="124">
+									<DataPath>Объект.ВКонфигурацииИРасширении_64.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ВКонфигурацииИРасширении_64НомерСтрокиКонтекстноеМеню" id="125"/>
+									<ExtendedTooltip name="ВКонфигурацииИРасширении_64НомерСтрокиРасширеннаяПодсказка" id="126"/>
+								</LabelField>
+								<InputField name="ВКонфигурацииИРасширении_64ДляПроверкиУдаления_67" id="128">
+									<DataPath>1/0:023a0c19-99e9-4b6f-bd22-59ccb2f5b70e/0:a9a893b5-69b1-4a29-a3fe-0f51031166ca</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ВКонфигурацииИРасширении_64ДляПроверкиУдаления_67КонтекстноеМеню" id="129"/>
+									<ExtendedTooltip name="ВКонфигурацииИРасширении_64ДляПроверкиУдаления_67РасширеннаяПодсказка" id="130"/>
+								</InputField>
+								<InputField name="ВКонфигурацииИРасширении_64ТолькоВКонфигурации_67" id="132">
+									<DataPath>Объект.ВКонфигурацииИРасширении_64.ТолькоВКонфигурации_67</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ВКонфигурацииИРасширении_64ТолькоВКонфигурации_67КонтекстноеМеню" id="133"/>
+									<ExtendedTooltip name="ВКонфигурацииИРасширении_64ТолькоВКонфигурации_67РасширеннаяПодсказка" id="134"/>
+								</InputField>
+								<InputField name="ВКонфигурацииИРасширении_64ВКонфигурацииИРасширении_67" id="136">
+									<DataPath>Объект.ВКонфигурацииИРасширении_64.ВКонфигурацииИРасширении_67</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ВКонфигурацииИРасширении_64ВКонфигурацииИРасширении_67КонтекстноеМеню" id="137"/>
+									<ExtendedTooltip name="ВКонфигурацииИРасширении_64ВКонфигурацииИРасширении_67РасширеннаяПодсказка" id="138"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ВКонфигурацииИРасширении</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+</Form>

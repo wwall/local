@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<InformationRegister uuid="c31900bd-64c3-4900-bc0b-67ba39607476">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.ТолькоВКонфигурации_17" category="Record">
+				<xr:TypeId>4b6aa51f-e337-4f34-8806-aacb49e15f78</xr:TypeId>
+				<xr:ValueId>c9e1e2a3-eb01-40d9-91be-f21cef626b4f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.ТолькоВКонфигурации_17" category="Manager">
+				<xr:TypeId>33492043-ae3b-4b11-b680-5ebe5aeaf390</xr:TypeId>
+				<xr:ValueId>a2c975dc-f924-4c1d-b55c-0a852d69933d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.ТолькоВКонфигурации_17" category="Selection">
+				<xr:TypeId>fa2706a0-b9e3-4f78-8c2a-498dd01d72d3</xr:TypeId>
+				<xr:ValueId>06598019-5a4a-46ff-8a2b-e804f8755597</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.ТолькоВКонфигурации_17" category="List">
+				<xr:TypeId>e70af6b0-db33-429c-a796-a299fea0cdda</xr:TypeId>
+				<xr:ValueId>28051e74-259c-4323-9b04-7a27b52ac78b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.ТолькоВКонфигурации_17" category="RecordSet">
+				<xr:TypeId>fbb54371-6345-4aeb-8154-49b574ef0cf0</xr:TypeId>
+				<xr:ValueId>df3b4293-0f43-4fdf-8d14-814bdd02c31e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.ТолькоВКонфигурации_17" category="RecordKey">
+				<xr:TypeId>55016c48-aff1-4eab-ab7d-b4c098d9676a</xr:TypeId>
+				<xr:ValueId>0dee65af-8d68-46ad-8439-bdf9366102ce</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.ТолькоВКонфигурации_17" category="RecordManager">
+				<xr:TypeId>69d1b064-6821-4ae7-a696-7d78062f3ed1</xr:TypeId>
+				<xr:ValueId>d15c6991-1ae2-4eb3-b8d2-c5d62487d62e</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ТолькоВКонфигурации_17</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>517f3b87-a9b4-4534-b7b0-dc0c297fe466</ExtendedConfigurationObject>
+			<DefaultRecordForm>InformationRegister.ТолькоВКонфигурации_17.Form.ПрефиксРасширения1_ФормаЗаписи</DefaultRecordForm>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Dimension uuid="ca00aa83-3509-4ff1-be47-425bdbe2e9d4">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Измерение1</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e2c3b27c-6105-4669-a7d0-8aa5f8deb7e7</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>10</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Form>ПрефиксРасширения1_ФормаЗаписи</Form>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

@@ -1,0 +1,107 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Document uuid="89fc7972-ee29-49cc-a191-e658f083c00d">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.ВКонфигурацииИРасширении" category="Object">
+				<xr:TypeId>c7f13c86-6094-4c7b-a7b9-32055d3d2902</xr:TypeId>
+				<xr:ValueId>b791be01-1695-4279-8271-f00dfd569dd0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.ВКонфигурацииИРасширении" category="Ref">
+				<xr:TypeId>46482d32-4438-4797-a596-4565f5704648</xr:TypeId>
+				<xr:ValueId>aa64b39c-0eb2-4e5b-96e4-68df0093ea93</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.ВКонфигурацииИРасширении" category="Selection">
+				<xr:TypeId>fb707618-101f-4b53-bb55-6fc1f15142c2</xr:TypeId>
+				<xr:ValueId>aee71e47-bc4a-4a7f-a037-c2374992f281</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.ВКонфигурацииИРасширении" category="List">
+				<xr:TypeId>9bcec485-9914-4501-8448-f9a0272632d2</xr:TypeId>
+				<xr:ValueId>bf16359e-f036-4b21-9a96-3ef4f8866645</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.ВКонфигурацииИРасширении" category="Manager">
+				<xr:TypeId>e25609f9-718e-4ee8-9b88-9a1695c436bb</xr:TypeId>
+				<xr:ValueId>8dce3c23-86c5-46d5-b9ae-b5070b9be7fa</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВКонфигурацииИРасширении</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>c3f39231-b498-424f-adba-08c8dad9f0b7</ExtendedConfigurationObject>
+			<RegisterRecords>
+				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ПрефиксРасширения1_РегистрНакопления2</xr:Item>
+			</RegisterRecords>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаДокумента</Form>
+			<TabularSection uuid="163c4f5e-f2d9-4a6d-9b58-6473ff209655">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.ВКонфигурацииИРасширении.ВКонфигурацииИРасширении_64" category="TabularSection">
+						<xr:TypeId>dffb00bf-44b6-44be-81e6-598c6f53b964</xr:TypeId>
+						<xr:ValueId>6533f335-14e7-4a18-9cfb-f43b08372209</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.ВКонфигурацииИРасширении.ВКонфигурацииИРасширении_64" category="TabularSectionRow">
+						<xr:TypeId>7fc1272c-a254-4932-88ea-25eb3cd6388a</xr:TypeId>
+						<xr:ValueId>1af781af-e34b-4adf-8d8a-16f9324e703e</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВКонфигурацииИРасширении_64</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>023a0c19-99e9-4b6f-bd22-59ccb2f5b70e</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="b331c59f-d5d0-4f40-8a54-94b99dd88d73">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ВКонфигурацииИРасширении_67</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>92c2b798-1d71-4ccd-a4ee-c8ad20fdd4cf</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:DocumentRef.ВКонфигурацииИРасширении</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="f708c07f-665c-4e82-a643-4a4edcb26a01">
+						<Properties>
+							<Name>ПрефиксРасширения1_Реквизит1</Name>
+							<Synonym/>
+							<Comment/>
+							<Type>
+								<v8:Type>xs:string</v8:Type>
+								<v8:StringQualifiers>
+									<v8:Length>10</v8:Length>
+									<v8:AllowedLength>Variable</v8:AllowedLength>
+								</v8:StringQualifiers>
+							</Type>
+							<PasswordMode>false</PasswordMode>
+							<Format/>
+							<EditFormat/>
+							<ToolTip/>
+							<MarkNegatives>false</MarkNegatives>
+							<Mask/>
+							<MultiLine>false</MultiLine>
+							<ExtendedEdit>false</ExtendedEdit>
+							<MinValue xsi:nil="true"/>
+							<MaxValue xsi:nil="true"/>
+							<FillChecking>DontCheck</FillChecking>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<ChoiceParameterLinks/>
+							<ChoiceParameters/>
+							<QuickChoice>Auto</QuickChoice>
+							<CreateOnInput>Auto</CreateOnInput>
+							<ChoiceForm/>
+							<LinkByType/>
+							<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+							<Indexing>DontIndex</Indexing>
+							<FullTextSearch>Use</FullTextSearch>
+							<DataHistory>Use</DataHistory>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>
